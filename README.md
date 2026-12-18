@@ -18,7 +18,18 @@
 
 - Manual Testing
 - Test Case Writing
+
+
 - Bug Reporting
 - SDLC & STLC
 - Basic SQL
 - GitHub
+
+
+
+
+## 📂 My Projects
+
+- Ecommerce Manual Testing Project
+- Test Case Documentation
+- Bug Report Documentation
