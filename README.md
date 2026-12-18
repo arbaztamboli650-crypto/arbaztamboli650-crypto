@@ -33,3 +33,9 @@
 - Ecommerce Manual Testing Project
 - Test Case Documentation
 - Bug Report Documentation
+
+
+
+## 🎯 Career Goal
+
+My goal is to become a Professional Software Tester and build my career in IT.
