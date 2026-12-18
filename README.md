@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Arbaz Tamboli</h1>
+<h3 align="center">Aspiring Manual Software Tester | BCS Student</h3>
 
-<!--
-**arbaztamboli650-crypto/arbaztamboli650-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📍 Location: **Pune**
+- 🧪 Focus: **Manual Testing, SQL & Software QA**
+- 📫 Email: **[arbaztamboli650@gmail.com](mailto:arbaztamboli650@gmail.com)**
+- 🔗 GitHub: **[github.com/arbaztamboli650-crypto](https://github.com/arbaztamboli650-crypto)**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Project
+
+- **[ecommerce-manual-testing](https://github.com/arbaztamboli650-crypto/ecommerce-manual-testing)** — Manual Testing Project covering Test Cases, Test Scenarios, Functional Testing, Bug Reports and Test Execution for an E-Commerce.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arbaztamboli650-crypto&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
